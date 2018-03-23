@@ -6,14 +6,14 @@ Programmeer een pinmachine
 
 ## 2. Voeg de tijd toe 
 
-`Welkom bij de J-Bank.`
-`Het is (tijd).`
+`Welkom bij de J-Bank.`  
+`Het is (tijd).`  
 
 ## 3. Vraag om het pasnummer
 
-`Welkom bij de J-Bank.`
-`Het is (tijd).`
-`Geef uw pasnummer in.`
+`Welkom bij de J-Bank.`  
+`Het is (tijd).`  
+`Geef uw pasnummer in.`  
 
 ## 4. Vraag ook om de pincode
 
