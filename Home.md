@@ -1,4 +1,4 @@
-Programmeer een pinmachine
+Programmeer een pinmachine, gebruik Java of Python
 
 ## 1. Programmeer het welkomstscherm
 
