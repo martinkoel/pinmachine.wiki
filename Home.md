@@ -46,4 +46,10 @@ Als de pincode incorrect is, zeg dan dat de pincode incorrect is en laat de gebr
 `Wat is uw pincode?`  
 `U heeft drie keer de verkeerde pincode ingevoerd. Het programma stopt.`  
 
+## 6. Voeg nog 3 klanten toe.
 
+Pasnummer 1001, pincode 6754  
+Pasnummer 1002, pincode 5611  
+Pasnummer 1003, pincode 2161  
+
+## 7. etc
