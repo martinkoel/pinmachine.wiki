@@ -31,7 +31,7 @@ Als de pincode incorrect is, zeg dan dat de pincode incorrect is en laat de gebr
 `Het is (tijd).`  
 `Geef uw pasnummer in`  
 `Wat is uw pincode?`  
-`Deze pincode is incorrect`
+`Deze pincode is incorrect`  
 `Wat is uw pincode?`  
 
 ## 6. Stop het programma als de pincode drie keer fout is ingevoerd.
@@ -40,10 +40,10 @@ Als de pincode incorrect is, zeg dan dat de pincode incorrect is en laat de gebr
 `Het is (tijd).`  
 `Geef uw pasnummer in`  
 `Wat is uw pincode?`  
-`Deze pincode is incorrect`
+`Deze pincode is incorrect`  
 `Wat is uw pincode?`  
-`Deze pincode is incorrect`
+`Deze pincode is incorrect`  
 `Wat is uw pincode?`  
-`U heeft drie keer de verkeerde pincode ingevoerd.`  
+`U heeft drie keer de verkeerde pincode ingevoerd. Het programma stopt.`  
 
 
