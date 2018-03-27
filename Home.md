@@ -15,6 +15,7 @@ Programmeer een pinmachine, gebruik Java of Python. Laat het resultaat na iedere
 `Het is (tijd).`  
 `Geef uw pasnummer in.`  
 
+tip: zie [Deze pagina](https://stackoverflow.com/questions/11871520/how-can-i-read-input-from-the-console-using-the-scanner-class-in-java)
 ## 4. Vraag ook om de pincode
 
 `Welkom bij de J-Bank.`  
