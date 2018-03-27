@@ -54,7 +54,7 @@ Pasnummer 2, pincode 5611
 Pasnummer 3, pincode 2161  
 
 ## 8. Voeg nu 97 nieuwe klanten toe.
-Maak een programma dat voor klanten 1004 t/m 1100 een willekeurige pincode verzint en maak hier gebruik van.
+Maak een programma dat voor klanten 4 t/m 100 een willekeurige pincode verzint en maak hier gebruik van.
 
 ### Niet verplichte, maar wel mogelijke varianten: 
 * Commit je code in dit github project en laat het via Github reviewen.
