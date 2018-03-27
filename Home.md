@@ -25,7 +25,7 @@ tip: zie [Deze pagina](https://stackoverflow.com/questions/11871520/how-can-i-re
 
 ## 5. Controleer of de pincode klopt
 
-Bij pasnummer 1000 hoort pincode 5672
+Bij pasnummer 0 hoort pincode 5672
 Als de pincode incorrect is, zeg dan dat de pincode incorrect is en laat de gebruiker een nieuwe pincode invullen.
 
 `Welkom bij de J-Bank.`  
@@ -49,9 +49,9 @@ Als de pincode incorrect is, zeg dan dat de pincode incorrect is en laat de gebr
 
 ## 7. Voeg nog 3 klanten toe.
 
-Pasnummer 1001, pincode 6754  
-Pasnummer 1002, pincode 5611  
-Pasnummer 1003, pincode 2161  
+Pasnummer 1, pincode 6754  
+Pasnummer 2, pincode 5611  
+Pasnummer 3, pincode 2161  
 
 ## 8. Voeg nu 97 nieuwe klanten toe.
 Maak een programma dat voor klanten 1004 t/m 1100 een willekeurige pincode verzint en maak hier gebruik van.
